@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mac & Frency | Friendship Site ✨</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+
+  <section id="intro">
+    <div class="intro-overlay">
+      <img src="images/logos.jpg" alt="Mac & Frency Logo" class="intro-logo">
+      <h1>Welcome to Mac & Frency</h1>
+      <p>Enter our lovely world of friendship, memories, and laughter 🎀</p>
+      <button id="enter-btn">Enter Site</button>
+    </div>
+    <div class="sparkles"></div>
+  </section>
+
+  <div id="main-content" class="hidden-content">
+
+    <header>
+      <div class="header-left">
+        <img src="images/logos.jpg" alt="logo" class="header-logo">
+        <div class="logo-text">Mac & Chez</div>
+      </div>
+
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#hobbies">Hobbies & Talents</a></li>
+          <li><a href="#funfacts">Fun Facts!</a></li>
+          <li><a href="#together">Together</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section id="home">
+      <h2>Welcome Home! 🏡</h2>
+      <p>In the grand tapestry of life, our threads—Frency's grace and Mac's shine—were beautifully interwoven. We are two kindred spirits, crafting a world of shared laughter, cherished memories, and boundless creativity, heart-to-heart. 🎀"</p>
+    </section>
+    <section id="about">
+      <h2>About Us 💖</h2>
+      <p>Behold! A carousel of charms and captured sunlight. Take a ribbon-tied tour through the faces we adore—from Frency's smile to Mac's sparkle, and the beautiful families and friends who make our fairytale complete. ✨</p>
+
+      <div id="about-carousel" class="carousel-container wide-carousel">
+        <div class="image-slider">
+          <div class="carousel-slide">
+            <img src="images/prinsi.jpg" alt="Frency">
+            <p>Frency</p>
+          </div>
+          <div class="carousel-slide">
+            <img src="images/makz.jpg" alt="Mac">
+            <p>Mac</p>
+          </div>
+          <div class="carousel-slide">
+            <img src="images/fam.jpg" alt="Families">
+            <p>Our Families</p>
+          </div>
+          <div class="carousel-slide">
+            <img src="images/fwens.jpg" alt="Friends">
+            <p>Our Friends</p>
+          </div>
+        </div>
+
+        <button class="prev-btn">◀</button>
+        <button class="next-btn">▶</button>
+        <div class="dots-container"></div>
+      </div>
+    </section>
+    
+    <section id="hobbies">
+      <h2>Hobbies & Talents ✨</h2>
+      <div class="hobbies-talents-container">
+
+        <div class="person-content">
+          <h3>Frency 🎀</h3>
+
+          <h4>Hobbies ‧₊˚🖇️✩ ₊˚🎧⊹♡</h4>
+          <p>Step into Frency's world of quiet pleasures, where every pastime is a piece of her heart. From the reflective ink of her journaling to the comfort found in classic movies, and the charming creation of delicate fuzzy wire flowers, she finds magic in the making. Swipe to see the beautiful results of her creative soul! 💌</p>
+          <div id="frency-hobbies-carousel" class="carousel-container">
+            <div class="image-slider">
+              <img src="images/journaling.jpg" alt="Journaling">
+              <img src="images/damovies.jpg" alt="Movies">
+              <img src="images/bcaafbea-1c1e-47f8-8817-72249b509349.jpg" alt="Wire Flowers">
+            </div>
+            <button class="prev-btn">◀</button>
+            <button class="next-btn">▶</button>
+            <div class="dots-container"></div>
+          </div>
+
+          <h4>Talent: Acting 🎭</h4>
+          <p>When Frency steps onto the stage, the world pauses. Her true talent lies in the transformative power of Acting—she can become anyone, weaving complex emotions and vibrant stories with just a glance. Witness her command of the spotlight in the video below! 🎬</p>
+          <div class="media-container">
+            <video controls>
+              <source src="images/acting.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+          </div>
+        </div>
+
+        <div class="person-content">
+          <h3>Mac 🌟</h3>
+
+          <h4>Hobbies ✩ ♬ ₊.🎧⋆☾⋆⁺₊✧</h4>
+          <p>The rhythm of Mac's life is a sweet harmony of movement and magic. He's energized by the swift choreography of Dancing, yet grounded by the slow, cozy precision of Crocheting. These hobbies showcase his talent for both expression and intricate detail. Swipe to see his unique woven wonders! ✨</p>
+          <div id="mac-hobbies-carousel" class="carousel-container">
+            <div class="image-slider">
+              <img src="images/mak.jpg" alt="Crochet 1">
+              <img src="images/chappy.jpg" alt="Crochet 2">
+            </div>
+            <button class="prev-btn">◀</button>
+            <button class="next-btn">▶</button>
+            <div class="dots-container"></div>
+          </div>
+
+          <h4>Talent: Dancing 💃</h4>
+          <p>Every step Mac takes is poetry in motion. His Dancing is a beautiful display of discipline and passion, where rhythm meets soul. He effortlessly glides between styles, captivating all who watch. Allow him to lead this visual dance; the performance begins below! 💖</p>
+          <div class="media-container">
+            <video controls>
+              <source src="images/dancinh.mp4" type="video/mp4">
+            </video>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="funfacts">
+      <h2>Fun Facts! 🤫</h2>
+      <div class="funfacts-container">
+
+        <div class="funfact-person">
+          <h3>Frency's Fun Facts</h3>
+
+          <div class="funfact-item">
+            <h4>1. Animal Lover 🐾</h4>
+            <p>Frency's heart holds enough warmth for an entire menagerie! She rules a secret, cozy kingdom of purrs and playful barks, caring for over ten cats, four dogs, and three tiny, sweet pups! Her home is truly a haven woven with kindness. Swipe through the photos to meet her furry royal court!</p>
+            <div id="frency-pets-carousel" class="carousel-container">
+              <div class="image-slider">
+                <img src="images/haru.jpg" alt="Pet 1">
+                <img src="images/killua.jpg" alt="Pet 2">
+                <img src="images/kitten.jpg" alt="Pet 3">
+              </div>
+              <button class="prev-btn">◀</button>
+              <button class="next-btn">▶</button>
+              <div class="dots-container"></div>
+            </div>
+          </div>
+
+          <div class="funfact-item">
+            <h4>2. Loves Editing 🎬</h4>
+            <p>She doesn't just watch; she transforms! Frency is a true sorceress of the digital arts, using magic (or editing software) to weave light, music, and moments into stunning video spells. Press play to witness her passion for editing—where ordinary footage becomes pure enchantment.</p>
+            <div class="media-container">
+              <video controls>
+                <source src="images/edit.mp4" type="video/mp4">
+              </video>
+            </div>
+          </div>
+
+          <div class="funfact-item">
+            <h4>3. Former SunStar Journalist </h4>
+            <p>Before casting her current spells, Frency wielded the powerful quill! She once walked the path of a truth-seeker as a journalist for SunStar Cebu, capturing real-life magic and sharing it with the world. Here is a treasured relic from her days in the press! 📰</p>
+            <img src="images/sunstar.jpg" alt="Frency Journalist" class="single-image">
+          </div>
+        </div>
+
+        <div class="funfact-person">
+          <h3>Mac's Fun Facts</h3>
+
+          <div class="funfact-item">
+            <h4>1. Crocheting 🧶</h4>
+            <p>Outside of academia, Mac's hands possess an ancient, calming craft. He practices the gentle spell of Crocheting, turning simple threads into plush, charming creatures and cozy comforts. It’s a peaceful contrast to the outside world! Swipe to admire the beautiful artistry of his woven wonders.</p>
+            <div id="mac-crochet-funfact-carousel" class="carousel-container">
+              <div class="image-slider">
+                <img src="images/shet.jpg" alt="Crochet A">
+                <img src="images/crosheting.jpg" alt="Crochet B">
+              </div>
+              <button class="prev-btn">◀</button>
+              <button class="next-btn">▶</button>
+              <div class="dots-container"></div>
+            </div>
+          </div>
+
+          <div class="funfact-item">
+            <h4>2. Sleeps Anywhere 😴</h4>
+            <p>A truly rare gift! Mac can tap into a deep, magical sleep at a moment’s notice, no matter the chaos surrounding him. He is the unchallenged champion of the nap, proving you can find tranquility everywhere. Watch the video below and try not to disturb the sleeping wizard!</p>
+            <div class="media-container">
+              <video controls>
+                <source src="images/eepy.mp4" type="video/mp4">
+              </video>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="together">
+      <h2>Mac & Frency Together 💞</h2>
+      <p>The Chapter of Us. These treasured images and our heartfelt video are little windows into the moments we love the most. From silly inside jokes to quiet shared smiles, take a beautiful journey with us through our favorite memories. Press play on the video for a final flourish of fun! 🌟</p>
+
+      <div id="together-carousel" class="carousel-container wide-carousel">
+        <div class="image-slider">
+          <img src="images/t2gether.jpg" alt="Together 1">
+          <img src="images/twogether.jpg" alt="Together 2">
+          <video controls>
+            <source src="images/nuraw.mp4" type="video/mp4">
+          </video>
+        </div>
+        <button class="prev-btn">◀</button>
+        <button class="next-btn">▶</button>
+        <div class="dots-container"></div>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2025 Mac & Frency | Made with 💗 and friendship</p>
+    </footer>
+
+  </div>
+</body>
+</html>
